@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: testing
+    database: sql-for-bigquery-470315
+    schema: Testing
+    tables:
+      - name: CUSTOMERS
